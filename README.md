@@ -1,6 +1,6 @@
 # Prateleira de Repositórios
 
-Repositórios de IA de código aberto, separados pelo que você quer fazer. São 125 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
+Repositórios de IA de código aberto, separados pelo que você quer fazer. São 127 até agora. Cada um diz o que faz, o que precisa para rodar, quanto custa e qual produto conhecido ele substitui.
 
 **Versão com filtros:** https://www.productweekly.com.br/prateleira
 
@@ -63,8 +63,8 @@ Antes de instalar, verifique este repositório: <link do repositório>. Leia o R
 - [Organizar o dia a dia](#organizar-o-dia-a-dia) (15)
 - [Finanças, viagem e currículo](#financas-viagem-e-curriculo) (5)
 - [Agentes e automação](#agentes-e-automacao) (17)
-- [Cursos, área de membros e comunidade](#cursos-area-de-membros-e-comunidade) (2)
-- [Construir apps e interfaces](#construir-apps-e-interfaces) (17)
+- [Cursos, área de membros e comunidade](#cursos-area-de-membros-e-comunidade) (3)
+- [Construir apps e interfaces](#construir-apps-e-interfaces) (18)
 
 ## Ler, pesquisar e escrever
 
@@ -1918,6 +1918,25 @@ Mostra o Claude Code trabalhando como um personagem numa oficina 3D no navegador
 
 > **Atenção:** Conteúdo em inglês e com a cara do ensino de países anglófonos; adapte para a realidade brasileira. Roda na sua conta de IA, sem servidor de terceiros.
 
+### Game-Anything
+
+`Skill` · [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)
+
+Skills para o agente de IA transformar qualquer assunto num jogo para aprender decidindo: você diz o tema numa frase, ele pergunta o que precisa, monta o jogo e confere se as regras ensinam o conteúdo certo.
+
+**Alternativa a:** Kahoot
+
+**Para que serve:**
+- Transformar um treinamento ou onboarding em jogo
+- Criar um jogo para ensinar um conceito difícil, como juros ou priorização
+- Estudar um assunto novo jogando
+
+**Como começar:** Clone o repositório, rode `npm install` e `bash scripts/install.sh <pasta-do-projeto>`; abra a pasta no Claude Code e peça "Use `ga-start` para fazer um jogo sobre ...".
+
+**Nível:** Médio · **Precisa de:** Terminal, Node.js, Claude Code · **Licença:** MIT · **Estrelas:** 5,8k · **Último push:** 10/12/2026 · **Situação:** Novo
+
+> **Atenção:** É do laboratório HKUDS, da Universidade de Hong Kong. A instalação baixa o Chromium para o agente testar o jogo. Quem cria o jogo é o seu agente, então gasta do seu plano.
+
 ### Icarus
 
 `App` · [tiberiolemes/icarus-area-de-membros](https://github.com/tiberiolemes/icarus-area-de-membros)
@@ -1990,6 +2009,25 @@ Ferramenta oficial da OpenAI que procura falhas de segurança no seu código, co
 **Nível:** Médio · **Precisa de:** Codex, Terminal · **Licença:** Apache-2.0 · **Estrelas:** 15k · **Último push:** 01/12/2026 · **Situação:** Oficial
 
 > **Atenção:** Feita para o Codex: o seu código é analisado pela OpenAI. Tem a opção de publicar relatórios na nuvem da OpenAI; não use em código de empresa sem autorização.
+
+### fast-anything
+
+`Plugin` · [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
+
+Mede onde o seu app está lento, pede ao Claude Code ou ao Codex para reescrever só essas funções numa linguagem mais rápida e confere se o resultado continua igual ao original.
+
+**Alternativa a:** Reescrever o app inteiro em Rust
+
+**Para que serve:**
+- Acelerar um app em Python, JavaScript ou Ruby sem reescrever tudo
+- Descobrir quais funções realmente pesam antes de otimizar
+- Testar a troca e voltar atrás se não compensar
+
+**Como começar:** No Claude Code: `/plugin marketplace add EL4CTEO/fast-anything` e `/plugin install fast-anything@fast-anything`; depois `fast-anything go --agent claude -- python app.py` com o comando que você usa para rodar o app.
+
+**Nível:** Médio · **Precisa de:** Terminal, Claude Code ou Codex · **Licença:** Apache-2.0 · **Estrelas:** 7,2k · **Último push:** 09/12/2026 · **Situação:** Novo
+
+> **Atenção:** Ele altera o código do projeto: use num projeto com git e revise o que mudou antes de seguir. Quem reescreve é o seu agente, então gasta do seu plano.
 
 ### grepai
 
@@ -2260,4 +2298,4 @@ Conhece uma ferramenta de IA de código aberto que resolve um problema real? [Ab
 
 O conteúdo desta lista está sob [CC BY 4.0](LICENSE): pode copiar e adaptar, dando o crédito. Cada ferramenta tem a sua própria licença, indicada no item.
 
-Estrelas e data do último push conferidos no GitHub. Lista gerada em 03/12/2026.
+Estrelas e data do último push conferidos no GitHub. Lista gerada em 10/12/2026.

@@ -3611,5 +3611,66 @@
     "imagem": "https://opengraph.githubassets.com/f06cc12aa2977d90c8b4c75e6f540e1b5df543ba81fcf35cdce6d884a347ba11/matthart1983/netwatch",
     "primeiro_passo": "`brew install netwatch` e rode `netwatch` no terminal.",
     "testado": false
+  },
+  {
+    "nome": "fast-anything",
+    "repo": "EL4CTEO/fast-anything",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "tipo": "plugin",
+    "categoria": "apps",
+    "destaque": "media",
+    "o_que_faz": "Mede onde o seu app está lento, pede ao Claude Code ou ao Codex para reescrever só essas funções numa linguagem mais rápida e confere se o resultado continua igual ao original.",
+    "para_que_serve": [
+      "Acelerar um app em Python, JavaScript ou Ruby sem reescrever tudo",
+      "Descobrir quais funções realmente pesam antes de otimizar",
+      "Testar a troca e voltar atrás se não compensar"
+    ],
+    "alternativa_a": "Reescrever o app inteiro em Rust",
+    "precisa": [
+      "Terminal",
+      "Claude Code ou Codex"
+    ],
+    "atencao": "Ele altera o código do projeto: use num projeto com git e revise o que mudou antes de seguir. Quem reescreve é o seu agente, então gasta do seu plano.",
+    "atencao_forte": false,
+    "licenca": "Apache-2.0",
+    "licenca_alerta": false,
+    "estrelas": "7,2k",
+    "ultimo_push": "09/12/2026",
+    "situacao": "Novo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/ecb77cf5f00290480bb4dbb5a75784355271bc556f1f7c5937ebab1f8efb6943/EL4CTEO/fast-anything",
+    "primeiro_passo": "No Claude Code: `/plugin marketplace add EL4CTEO/fast-anything` e `/plugin install fast-anything@fast-anything`; depois `fast-anything go --agent claude -- python app.py` com o comando que você usa para rodar o app.",
+    "testado": false
+  },
+  {
+    "nome": "Game-Anything",
+    "repo": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "tipo": "skill",
+    "categoria": "cursos",
+    "destaque": "media",
+    "o_que_faz": "Skills para o agente de IA transformar qualquer assunto num jogo para aprender decidindo: você diz o tema numa frase, ele pergunta o que precisa, monta o jogo e confere se as regras ensinam o conteúdo certo.",
+    "para_que_serve": [
+      "Transformar um treinamento ou onboarding em jogo",
+      "Criar um jogo para ensinar um conceito difícil, como juros ou priorização",
+      "Estudar um assunto novo jogando"
+    ],
+    "alternativa_a": "Kahoot",
+    "precisa": [
+      "Terminal",
+      "Node.js",
+      "Claude Code"
+    ],
+    "atencao": "É do laboratório HKUDS, da Universidade de Hong Kong. A instalação baixa o Chromium para o agente testar o jogo. Quem cria o jogo é o seu agente, então gasta do seu plano.",
+    "atencao_forte": false,
+    "licenca": "MIT",
+    "licenca_alerta": false,
+    "estrelas": "5,8k",
+    "ultimo_push": "10/12/2026",
+    "situacao": "Novo",
+    "situacao_alerta": false,
+    "imagem": "https://opengraph.githubassets.com/29ecbc093de1338b87bdb45432fef85abc8bb98c5011471b6fc9507ad89c46b8/HKUDS/Game-Anything",
+    "primeiro_passo": "Clone o repositório, rode `npm install` e `bash scripts/install.sh <pasta-do-projeto>`; abra a pasta no Claude Code e peça \"Use `ga-start` para fazer um jogo sobre ...\".",
+    "testado": false
   }
 ]
